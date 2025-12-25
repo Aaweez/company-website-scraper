@@ -1,0 +1,49 @@
+{
+  "identity": {
+    "company_name": "Deep Thought",
+    "website_url": "https://deepthought.education/",
+    "tagline": "DT powers the teams of futuristic startups. Young contributors unlearn, relearn with us, to create socio-economic value. DT repositions the education industry, DT is India's answer to Tesla."
+  },
+  "business_summary": {
+    "description": "DT powers the teams of futuristic startups. Young contributors unlearn, relearn with us, to create socio-economic value. DT repositions the education industry, DT is India's answer to Tesla.",
+    "inferred_focus": "AI-first workflows, startup enablement, education innovation"
+  },
+  "key_pages_detected": {
+    "about-us": "https://deepthought.education/about-us",
+    "services": "https://deepthought.education/services",
+    "clients": "https://deepthought.education/clients",
+    "careers": "https://deepthought.education/careers",
+    "contact": "https://deepthought.education/contact",
+    "articles": "https://deepthought.education/articles"
+  },
+  "social_links": {
+    "linkedin": [],
+    "twitter": [],
+    "youtube": [],
+    "instagram": []
+  },
+  "contact_details": {
+    "emails": [
+      "not found"
+    ],
+    "phones": [
+      "not found"
+    ]
+  },
+  "metadata": {
+    "scrape_timestamp": "2025-12-25T07:47:08.183735",
+    "pages_visited": [
+      "homepage",
+      "https://deepthought.education/about-us",
+      "https://deepthought.education/services",
+      "https://deepthought.education/clients",
+      "https://deepthought.education/careers",
+      "https://deepthought.education/contact",
+      "https://deepthought.education/articles"
+    ],
+    "limitations": [
+      "SSL verification disabled due to local certificate issue",
+      "Social links and contact details may be JS-rendered and not visible in static HTML"
+    ]
+  }
+}
